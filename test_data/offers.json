@@ -1,0 +1,101 @@
+[
+ {
+  "type": "Line Item Discount",
+  "basic": {
+   "title": "Auto LineItem 10pct",
+   "internal_name": "Auto_LineItem_10pct",
+   "description": "automation",
+   "start_day": 8
+  },
+  "params": {
+   "discount_method": "Percent",
+   "amount": "10",
+   "all_products": true
+  }
+ },
+ {
+  "type": "Transaction Level Discount",
+  "basic": {
+   "title": "Auto Txn 5 Dollar",
+   "internal_name": "Auto_Txn_5usd",
+   "start_day": 8
+  },
+  "params": {
+   "discount_method": "Dollar",
+   "amount": "5",
+   "discounted_quantity": "1"
+  }
+ },
+ {
+  "type": "Cents Off Per Gallon on Fuels",
+  "basic": {
+   "title": "Auto CPG 10c",
+   "internal_name": "Auto_CPG_10c",
+   "start_day": 8
+  },
+  "params": {
+   "amount": "10",
+   "gallon_limit": "20"
+  }
+ },
+ {
+  "type": "Individual Product Rebate",
+  "basic": {
+   "title": "Auto Rebate 2usd",
+   "internal_name": "Auto_Rebate_2usd",
+   "start_day": 8
+  },
+  "params": {
+   "discount_method": "Dollar",
+   "amount": "2",
+   "all_products": true
+  }
+ },
+ {
+  "type": "Buy X Get Subset Of X",
+  "basic": {
+   "title": "Auto BuyXGetSubset",
+   "internal_name": "Auto_BuyXGetSubset",
+   "start_day": 8
+  },
+  "params": {
+   "discount_method": "Percent",
+   "amount": "10",
+   "all_products": true,
+   "redemption_cap": "1"
+  }
+ },
+ {
+  "type": "Stackable CPG Discount (Sunoco CoBrand)",
+  "basic": {
+   "title": "Auto Stackable CPG",
+   "internal_name": "Auto_Stackable_CPG",
+   "start_day": 8
+  },
+  "params": {}
+ },
+ {
+  "type": "Stackable Line Item Discount",
+  "basic": {
+   "title": "Auto Stackable LineItem",
+   "internal_name": "Auto_Stackable_LI",
+   "start_day": 8
+  },
+  "params": {
+   "discount_method": "Percent",
+   "amount": "10"
+  }
+ },
+ {
+  "type": "Combo Line Item Discount",
+  "basic": {
+   "title": "Auto Combo LineItem",
+   "internal_name": "Auto_Combo_LI",
+   "start_day": 8
+  },
+  "params": {
+   "discount_method": "Percent",
+   "amount": "10"
+  }
+ }
+]

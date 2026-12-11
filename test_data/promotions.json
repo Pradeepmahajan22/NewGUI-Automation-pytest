@@ -1,0 +1,458 @@
+[
+  {
+    "name": "Transaction Level Earn - S&D",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Transaction Level Earn - S&D",
+      "Internal Name": "Auto_Promo_Transaction_Level_Earn___S_D",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Transaction Level Earn"
+      },
+      "Currency": {
+        "select": "S&D"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Earn Per Dollar": "1",
+      "Earn Per Transaction": "1"
+    }
+  },
+  {
+    "name": "Transaction Level Earn - Points",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Transaction Level Earn - Points",
+      "Internal Name": "Auto_Promo_Transaction_Level_Earn___Points",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Transaction Level Earn"
+      },
+      "Currency": {
+        "select": "Points"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Earn Per Dollar": "1",
+      "Earn Per Transaction": "1"
+    }
+  },
+  {
+    "name": "Transaction Level Earn - Cents Off Per Gallon",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Transaction Level Earn - Cents Off Per Gallon",
+      "Internal Name": "Auto_Promo_Transaction_Level_Earn___Cents_Off_Per_Gallon",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Transaction Level Earn"
+      },
+      "Currency": {
+        "select": "Cents Off Per Gallon"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Earn Per Dollar": "1",
+      "Earn Per Transaction": "1"
+    }
+  },
+  {
+    "name": "Transaction Level Earn - Brand Dollar",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Transaction Level Earn - Brand Dollar",
+      "Internal Name": "Auto_Promo_Transaction_Level_Earn___Brand_Dollar",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Transaction Level Earn"
+      },
+      "Currency": {
+        "select": "Brand Dollar"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Earn Per Dollar": "1",
+      "Earn Per Transaction": "1"
+    }
+  },
+  {
+    "name": "Transaction Level Earn - Entries",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Transaction Level Earn - Entries",
+      "Internal Name": "Auto_Promo_Transaction_Level_Earn___Entries",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Transaction Level Earn"
+      },
+      "Currency": {
+        "select": "Entries"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Earn Per Dollar": "1",
+      "Earn Per Transaction": "1"
+    }
+  },
+  {
+    "name": "Line Item Earn - S&D - Quantity",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Line Item Earn - S&D - Quantity",
+      "Internal Name": "Auto_Promo_Line_Item_Earn___S_D___Quantity",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Line Item Earn"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Currency": {
+        "select": "S&D"
+      },
+      "Earn Method": {
+        "select": "Quantity"
+      },
+      "Amount": "1"
+    }
+  },
+  {
+    "name": "Line Item Earn - Points - Dollar",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Line Item Earn - Points - Dollar",
+      "Internal Name": "Auto_Promo_Line_Item_Earn___Points___Dollar",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Line Item Earn"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Currency": {
+        "select": "Points"
+      },
+      "Earn Method": {
+        "select": "Dollar"
+      },
+      "Amount": "1"
+    }
+  },
+  {
+    "name": "Line Item Earn - Cents Off Per Gallon - Quantity",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Line Item Earn - Cents Off Per Gallon - Quantity",
+      "Internal Name": "Auto_Promo_Line_Item_Earn___Cents_Off_Per_Gallon___Quantity",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Line Item Earn"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Currency": {
+        "select": "Cents Off Per Gallon"
+      },
+      "Earn Method": {
+        "select": "Quantity"
+      },
+      "Amount": "1"
+    }
+  },
+  {
+    "name": "Line Item Earn - Brand Dollar - Dollar",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Line Item Earn - Brand Dollar - Dollar",
+      "Internal Name": "Auto_Promo_Line_Item_Earn___Brand_Dollar___Dollar",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Line Item Earn"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Currency": {
+        "select": "Brand Dollar"
+      },
+      "Earn Method": {
+        "select": "Dollar"
+      },
+      "Amount": "1"
+    }
+  },
+  {
+    "name": "Line Item Earn - Entries - Quantity",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Line Item Earn - Entries - Quantity",
+      "Internal Name": "Auto_Promo_Line_Item_Earn___Entries___Quantity",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Line Item Earn"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Currency": {
+        "select": "Entries"
+      },
+      "Earn Method": {
+        "select": "Quantity"
+      },
+      "Amount": "1"
+    }
+  },
+  {
+    "name": "Line Item Instant Reward",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Line Item Instant Reward",
+      "Internal Name": "Auto_Promo_Line_Item_Instant_Reward",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Line Item Instant Reward"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Instant Rewards": {
+        "select": "*"
+      },
+      "Quantity Required for Elligibility": "1"
+    }
+  },
+  {
+    "name": "Combo Line Item Promotion - S&D - Earn Per Eligible Combo",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Combo Line Item Promotion - S&D - Earn Per Eligible Combo",
+      "Internal Name": "Auto_Promo_Combo_Line_Item_Promotion___S_D___Earn_Per_Eligible_Combo",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Combo Line Item Promotion"
+      },
+      "Triggering Products": {
+        "picker": true
+      },
+      "Earn Method": {
+        "select": "Earn Per Eligible Combo"
+      },
+      "Amount": "1",
+      "Currency": {
+        "select": "S&D"
+      },
+      "_add combo product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1"
+    }
+  },
+  {
+    "name": "Combo Line Item Promotion - Points - Earn Per Eligible Dollar",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Combo Line Item Promotion - Points - Earn Per Eligible Dollar",
+      "Internal Name": "Auto_Promo_Combo_Line_Item_Promotion___Points___Earn_Per_Eligible_Dollar",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Combo Line Item Promotion"
+      },
+      "Triggering Products": {
+        "picker": true
+      },
+      "Earn Method": {
+        "select": "Earn Per Eligible Dollar"
+      },
+      "Amount": "1",
+      "Currency": {
+        "select": "Points"
+      },
+      "_add combo product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1"
+    }
+  },
+  {
+    "name": "Combo Line Item Promotion - Cents Off Per Gallon - Earn Per Eligible Combo",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Combo Line Item Promotion - Cents Off Per Gallon - Earn Per Eligible Combo",
+      "Internal Name": "Auto_Promo_Combo_Line_Item_Promotion___Cents_Off_Per_Gallon___Earn_Per_Eligible_Combo",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Combo Line Item Promotion"
+      },
+      "Triggering Products": {
+        "picker": true
+      },
+      "Earn Method": {
+        "select": "Earn Per Eligible Combo"
+      },
+      "Amount": "1",
+      "Currency": {
+        "select": "Cents Off Per Gallon"
+      },
+      "_add combo product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1"
+    }
+  },
+  {
+    "name": "Combo Line Item Promotion - Brand Dollar - Earn Per Eligible Dollar",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Combo Line Item Promotion - Brand Dollar - Earn Per Eligible Dollar",
+      "Internal Name": "Auto_Promo_Combo_Line_Item_Promotion___Brand_Dollar___Earn_Per_Eligible_Dollar",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Combo Line Item Promotion"
+      },
+      "Triggering Products": {
+        "picker": true
+      },
+      "Earn Method": {
+        "select": "Earn Per Eligible Dollar"
+      },
+      "Amount": "1",
+      "Currency": {
+        "select": "Brand Dollar"
+      },
+      "_add combo product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1"
+    }
+  },
+  {
+    "name": "Combo Line Item Promotion - Entries - Earn Per Eligible Combo",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Combo Line Item Promotion - Entries - Earn Per Eligible Combo",
+      "Internal Name": "Auto_Promo_Combo_Line_Item_Promotion___Entries___Earn_Per_Eligible_Combo",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Combo Line Item Promotion"
+      },
+      "Triggering Products": {
+        "picker": true
+      },
+      "Earn Method": {
+        "select": "Earn Per Eligible Combo"
+      },
+      "Amount": "1",
+      "Currency": {
+        "select": "Entries"
+      },
+      "_add combo product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1"
+    }
+  },
+  {
+    "name": "Combo Line Item Instant Reward",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Combo Line Item Instant Reward",
+      "Internal Name": "Auto_Promo_Combo_Line_Item_Instant_Reward",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Combo Line Item Instant Reward"
+      },
+      "Triggering Products": {
+        "picker": true
+      },
+      "Instant Rewards": {
+        "select": "*"
+      },
+      "_add combo product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1"
+    }
+  },
+  {
+    "name": "Referee Benefit Line Item Earn",
+    "menu": "Basic",
+    "fields": {
+      "Title": "Auto Promotion Referee Benefit Line Item Earn",
+      "Internal Name": "Auto_Promo_Referee_Benefit_Line_Item_Earn",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "review": {
+      "Type": {
+        "select": "Referee Benefit Line Item Earn"
+      },
+      "Targeted Products": {
+        "picker": true
+      },
+      "Referral Benefit Currency Credits": {
+        "select": "*"
+      },
+      "Referral Benefit Offers": {
+        "select": "*"
+      }
+    }
+  }
+]

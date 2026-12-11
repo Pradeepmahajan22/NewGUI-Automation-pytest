@@ -1,0 +1,137 @@
+[
+  {
+    "menu": "Dollar Off",
+    "fields": {
+      "Internal Name": "Auto_Menu_DollarOff",
+      "Amount": "5",
+      "Discount Type": {
+        "select": "Line item"
+      }
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      }
+    }
+  },
+  {
+    "menu": "Percent Off",
+    "fields": {
+      "Internal Name": "Auto_Menu_PercentOff",
+      "Amount": "10",
+      "Discount Type": {
+        "select": "Line item"
+      }
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      }
+    }
+  },
+  {
+    "menu": "Transaction",
+    "fields": {
+      "Internal Name": "Auto_Menu_Transaction",
+      "Percent or Dollar?": {
+        "select": "Percent"
+      }
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      }
+    }
+  },
+  {
+    "menu": "Fixed Price",
+    "fields": {
+      "Internal Name": "Auto_Menu_FixedPrice",
+      "Discounted Products": {
+        "picker": true
+      },
+      "Amount": "10"
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      }
+    }
+  },
+  {
+    "menu": "Flash",
+    "fields": {
+      "Internal Name": "Auto_Menu_Flash",
+      "Discount Type": {
+        "select": "Line item"
+      },
+      "Redemption Cap": "100"
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      },
+      "Flash Offer Limit Type": {
+        "radio": "Percent"
+      }
+    }
+  },
+  {
+    "menu": "Free Item",
+    "fields": {
+      "Internal Name": "Auto_Menu_FreeItem"
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      }
+    }
+  },
+  {
+    "menu": "Cents Off Per Gallon",
+    "fields": {
+      "Internal Name": "Auto_Menu_CentsOff",
+      "CPG Amount": "10",
+      "Gallon Limit": "20",
+      "Fuel Grades": {
+        "picker": true
+      }
+    }
+  },
+  {
+    "menu": "Buy X Get Subset of X",
+    "fields": {
+      "Discount Method": {
+        "select": "Percent"
+      },
+      "Amount": "10",
+      "Internal Name": "Auto_Menu_BuyXGetSubset",
+      "# of items required to trigger discount (Buy X)": "2"
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      },
+      "Triggering Products": {
+        "picker": "User Created"
+      }
+    }
+  },
+  {
+    "menu": "Happy Hour",
+    "fields": {
+      "Internal Name": "Auto_Menu_HappyHour",
+      "Happy Hour Start Time (24-hour format)": "17:00",
+      "Happy Hour End Time (24-hour format)": "19:00",
+      "Discount Type": {
+        "select": "Line item"
+      }
+    },
+    "review": {
+      "Discounted Products": {
+        "picker": true
+      },
+      "Amount": "10"
+    }
+  }
+]
