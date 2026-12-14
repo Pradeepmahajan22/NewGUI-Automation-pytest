@@ -27,6 +27,9 @@ def all_type_tags():
     tags |= {slug(o["menu"]) for o in _load("menu_offers.json")}
     tags |= {slug(promo_type(p)) for p in _load("promotions.json")}
     tags |= {slug(r["type"]) for r in _load("rewards.json")}
+    tags |= {slug(r["type"]) for r in _load("redemption_levels.json")}
+    tags |= {slug(r["type"]) for r in _load("currency_credits.json")}
+    tags |= {slug(r["type"]) for r in _load("advertisements.json")}
     return sorted(tags)
 
 

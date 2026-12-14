@@ -15,6 +15,9 @@ cstore_automation/
 │   ├── wizard_offer_page.py  #   Create Offer sub-menus + Review Changes dialog helpers
 │   ├── promotion_page.py     #   Create Promotion
 │   ├── reward_page.py        #   Create Reward (13 types)
+│   ├── redemption_level_page.py  #   Add Redemption Level
+│   ├── currency_credit_page.py   #   Add Currency Credit (dialog on the View All list)
+│   ├── advertisement_page.py     #   Create Advertisement (9 types, checkboxes, image upload)
 │   └── copy_page.py          #   Copy the first offer / promotion in a View All list
 ├── tests/
 │   ├── test_login.py, test_forgot_password.py
@@ -22,6 +25,9 @@ cstore_automation/
 │   ├── test_create_offer_menu.py   # other Create Offer sub-menus <- test_data/menu_offers.json
 │   ├── test_create_promotion.py    # <- test_data/promotions.json
 │   ├── test_create_reward.py       # <- test_data/rewards.json
+│   ├── test_create_redemption_level.py  # <- test_data/redemption_levels.json
+│   ├── test_create_currency_credit.py   # <- test_data/currency_credits.json
+│   ├── test_create_advertisement.py     # <- test_data/advertisements.json (+ test_data/images/)
 │   └── test_copy.py                # copy offer / copy promotion
 ├── test_data/                # JSON test data
 ├── utils/                    # logger, screenshot helpers, tags (per-type markers)
@@ -69,6 +75,9 @@ allure open reports\allure-report
 | Offers: sub-menus (Happy Hour, Flash, ...) | `..\.venv\Scripts\python.exe -m pytest --menu "Flash,Dollar Off"` |
 | Promotions | `..\.venv\Scripts\python.exe -m pytest --menu promotion` |
 | Rewards | `..\.venv\Scripts\python.exe -m pytest --menu reward` |
+| Redemption Levels | `..\.venv\Scripts\python.exe -m pytest --menu redemption` |
+| Currency Credit | `..\.venv\Scripts\python.exe -m pytest --menu currency` |
+| Advertisements | `..\.venv\Scripts\python.exe -m pytest --menu advertisement` |
 | Copy (offer + promotion) | `..\.venv\Scripts\python.exe -m pytest --menu copy` |
 | Smoke only | `..\.venv\Scripts\python.exe -m pytest -m smoke` |
 
@@ -227,3 +236,35 @@ Add an entry to `test_data/rewards.json` (or `promotions.json`) with the same ke
 
 Examples: `..\.venv\Scripts\python.exe -m pytest --login once --alluredir=reports\allure-results` (whole suite),
 `..\.venv\Scripts\python.exe -m pytest --login once --menu reward`.
+
+## Redemption Levels (Sidebar > CStore > Redemption Levels > Add Redemption Level > Basic)
+
+`tests\test_create_redemption_level.py` + `pages\redemption_level_page.py` + `test_data\redemption_levels.json` (4 cases: S&D/Points x Active/Inactive). Run with `--menu redemption` or `-m redemption_level`. One Featured Fields panel: Redemption Level Name, Status, Currency (S&D | Points), Amount. There is no Review Changes dialog: Submit saves immediately ("Saved Successfully!" then Okay). The test appends a timestamp to the name so each run creates a unique level. These levels then appear in the Reward "Redemption Levels List" (e.g. `Silver Level (Amount:50.0)`).
+
+## Currency Credit (Sidebar > CStore > Currency Credit > View All Currency Credit > blue "+")
+
+`tests\test_create_currency_credit.py` + `pages\currency_credit_page.py` + `test_data\currency_credits.json` (24 cases). Run with `--menu currency` or `-m currency_credit`; one group with `-k "Combination"`, `-k "Reward Type"` or `-k "Currency -"`. About 20 minutes; each run saves 24 real credits on QA.
+
+| Group | Cases | Covers |
+|---|---|---|
+| `Currency - <name>` | 5 | every Loyalty Currency (S&D, Points, Cents Off Per Gallon, Brand Dollar, Entries) with one reward type (CSR Rewards) |
+| `Reward Type - <name>` | 9 | every Reward Type (Birthday, CSR, Payment Registration, Promo Code, Referral Benefit, Referred Benefit, Registration, SMS Opt in, Third Party) alone, with S&D |
+| `Combination - <currency> + 2 reward types` | 5 | each currency with a pair of reward types |
+| `Combination - <currency> + all reward types` | 5 | each currency with all 9 reward types selected |
+
+How it works: the list page's blue **+** opens the "Add New Currency Credit" dialog: Name, Loyalty Currency, Start Time, End Time (optional), Description, Value, Reward Type (**multi-select**, data `{"multi": [...]}`), Status, and optional applicable/excluded members. Submit saves directly ("Currency reward added successfully" then Okay); there is no Review dialog.
+
+Quirks: Start Time is a date-and-time picker, so pick the day and then press **Set**. The Loyalty Currency dropdown stays empty (cannot be opened) if the dialog is opened too soon after the list page loads, so the page waits a few seconds first and, if filling fails, closes the dialog and retries with a fresh one. Names get a timestamp suffix so each run creates new credits. The full currency x reward-type matrix (45 cases) is not included; add rows to `currency_credits.json` for it.
+
+## Advertisements (Sidebar > CStore > Advertisements > Create Advertisement > <type>)
+
+`tests\test_create_advertisement.py` + `pages\advertisement_page.py` + `test_data\advertisements.json` (15 cases) + `test_data\images\` (`image-1061.jpg` from your sample images, plus generated PNGs as fallback). Run with `--menu advertisement` or `-m advertisement`; a subset with e.g. `-k "Basic"` or `-k "Kiosk"`. About 25 minutes; each run saves 15 real ads on QA.
+
+| Group | Cases | Covers |
+|---|---|---|
+| `Basic - ...` | 7 | default checkboxes, all checkboxes ticked, and each extra checkbox alone |
+| `<type> - all checkboxes` | 8 | Featured, Tobacco, Alcohol, Link To External Site, Kiosk, Marketing, Dover, News, each with every checkbox ticked |
+
+**Checkboxes** (data key `checks`): *Featured* and *Age Verification Required* under Featured Fields; *KIOSK Ad?*, *Age Restricted*, *Marketing Ad* and *Sweep Stakes* under **Advance Options** (collapsed on Basic, open on the other types; the page opens it). Some are on by default depending on the type (Featured on Basic/Featured, KIOSK on Kiosk, Marketing Ad on Marketing/Dover); ticking skips boxes that are already on. **News has no Featured checkbox**, so its case ticks the other five only.
+
+Flow: fill Title, Start Date, Description (Tobacco, Alcohol and News have no Description; Link To External Site also needs a URL), tick the boxes, Submit, then in the **Review Changes** dialog upload the mandatory primary image and press Finalize. The primary image is `test_data\images\image-1061.jpg` (copied from `C:\Users\pradeep.mahajan_info\Desktop\Sample images`); set `CSTORE_IMAGE_DIR` in `.env` to use another folder (the file name stays `image-1061.jpg`). The app only accepts images whose height is about 61% of the width (1080x660 ratio): of your 28 samples only `image-1061.jpg` (1280x791) fits; the rest are rejected. Quirks: clicking a checkbox's label does not tick it (click the box, or the input); Finalize stays disabled until the primary image (1080x660, marked "Mandatory Image") is uploaded: click the *No Image* tile, send the PNG to the hidden `input[type=file]`, press the blue **Upload** button; the dialog renders slowly, so the page waits for its Images section before deciding. The secondary image (295x458) is optional and not used by default.
