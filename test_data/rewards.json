@@ -1,0 +1,272 @@
+[
+  {
+    "type": "Stackable Line Item Discount",
+    "fields": {
+      "Title": "Auto Reward Stackable Line Item Discount",
+      "Internal Name": "Auto_Reward_Stackable_Line_Item_Discount",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Stackable Line Item Discount"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "New Product Group": {
+        "button": "New Product Group"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Weight": "1",
+      "Discount Method": {
+        "select": "Percent"
+      },
+      "Amount": "10",
+      "Discounted QTY": "1"
+    },
+    "review": {
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "Currency Conversion",
+    "fields": {
+      "Title": "Auto Reward Currency Conversion",
+      "Internal Name": "Auto_Reward_Currency_Conversion",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Currency Conversion"
+      },
+      "Target Currency": {
+        "select": "*"
+      },
+      "Target Currency Amount": "10"
+    },
+    "review": {
+      "Redemption Levels List": {
+        "select": "Silver Level (Amount:50.0)"
+      }
+    }
+  },
+  {
+    "type": "Partner Reward",
+    "fields": {
+      "Title": "Auto Reward Partner Reward",
+      "Internal Name": "Auto_Reward_Partner_Reward",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Partner Reward"
+      },
+      "Partner Code Type": {
+        "select": "*"
+      },
+      "Code": "AUTO123"
+    }
+  },
+  {
+    "type": "CPG Currency Redemption",
+    "fields": {
+      "Title": "Auto Reward CPG Currency Redemption",
+      "Internal Name": "Auto_Reward_CPG_Currency_Redemption",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "CPG Currency Redemption"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "Fuel Grades": {
+        "picker": true
+      },
+      "Currency": {
+        "select": "*"
+      },
+      "Gallon Limit": "20"
+    }
+  },
+  {
+    "type": "Brand Dollars Redemption",
+    "fields": {
+      "Title": "Auto Reward Brand Dollars Redemption",
+      "Internal Name": "Auto_Reward_Brand_Dollars_Redemption",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Brand Dollars Redemption"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "Currency": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "Transaction Level Discount",
+    "fields": {
+      "Title": "Auto Reward Transaction Level Discount",
+      "Internal Name": "Auto_Reward_Transaction_Level_Discount",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Transaction Level Discount"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "Discounted Products": {
+        "picker": true
+      },
+      "Discounted Quantity": "1",
+      "Percent or Dollar?": {
+        "select": "Percent"
+      },
+      "Amount": "10"
+    },
+    "review": {
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "Line Item Discount",
+    "fields": {
+      "Title": "Auto Reward Line Item Discount",
+      "Internal Name": "Auto_Reward_Line_Item_Discount",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Line Item Discount"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "Discounted Products": {
+        "picker": true
+      },
+      "Discount Method": {
+        "select": "Percent"
+      },
+      "Amount": "10"
+    },
+    "review": {
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "Cents Off Per Gallon on Fuels",
+    "fields": {
+      "Title": "Auto Reward Cents Off Per Gallon on Fuels",
+      "Internal Name": "Auto_Reward_Cents_Off_Per_Gallon_on_Fuels",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Cents Off Per Gallon on Fuels"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "Fuel Grades": {
+        "picker": true
+      },
+      "Cents Off Per Gallon Amount": "10",
+      "Gallon Limit": "20"
+    },
+    "review": {
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "Individual Product Rebate",
+    "fields": {
+      "Title": "Auto Reward Individual Product Rebate",
+      "Internal Name": "Auto_Reward_Individual_Product_Rebate",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Individual Product Rebate"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "Discounted Products": {
+        "picker": true
+      },
+      "Discount Method": {
+        "select": "Dollar"
+      },
+      "Amount": "2"
+    },
+    "review": {
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "Combo Line Item Discount",
+    "fields": {
+      "Title": "Auto Reward Combo Line Item Discount",
+      "Internal Name": "Auto_Reward_Combo_Line_Item_Discount",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Combo Line Item Discount"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message",
+      "New Combo Product": {
+        "button": "New Combo Product"
+      },
+      "Applicable Products": {
+        "picker": true
+      },
+      "Required Qty": "1",
+      "Discount Method": {
+        "select": "Percent"
+      },
+      "Amount": "10"
+    },
+    "review": {
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  },
+  {
+    "type": "SMS",
+    "fields": {
+      "Title": "Auto Reward SMS",
+      "Internal Name": "Auto_Reward_SMS",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "SMS"
+      },
+      "Message Body(160 characters recommended)": "Automation SMS reward"
+    }
+  },
+  {
+    "type": "Stackable CPG Discount (Sunoco CoBrand)",
+    "fields": {
+      "Title": "Auto Reward Stackable CPG Discount (Sunoco CoBrand)",
+      "Internal Name": "Auto_Reward_Stackable_CPG_Discount",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "Stackable CPG Discount (Sunoco CoBrand)"
+      },
+      "Short Prompt Message": "Auto short",
+      "Long Prompt Message": "Auto long prompt message"
+    }
+  },
+  {
+    "type": "PopUp",
+    "fields": {
+      "Title": "Auto Reward PopUp",
+      "Internal Name": "Auto_Reward_PopUp",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Type": {
+        "select": "PopUp"
+      },
+      "Message Title": "Auto popup",
+      "Message Body(160 characters recommended)": "Automation popup",
+      "Special Rewards": {
+        "select": "*"
+      }
+    }
+  }
+]

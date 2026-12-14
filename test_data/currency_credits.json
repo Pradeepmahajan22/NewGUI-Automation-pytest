@@ -1,0 +1,503 @@
+[
+  {
+    "type": "Currency - S&D",
+    "fields": {
+      "Name": "Auto CC Currency S&D",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "2",
+      "Reward Type": {
+        "multi": [
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Currency - Points",
+    "fields": {
+      "Name": "Auto CC Currency Points",
+      "Loyalty Currency": {
+        "select": "Points"
+      },
+      "Start Time": 28,
+      "Value": "3",
+      "Reward Type": {
+        "multi": [
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Currency - Cents Off Per Gallon",
+    "fields": {
+      "Name": "Auto CC Currency Cents Off Per Gallon",
+      "Loyalty Currency": {
+        "select": "Cents Off Per Gallon"
+      },
+      "Start Time": 28,
+      "Value": "4",
+      "Reward Type": {
+        "multi": [
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Currency - Brand Dollar",
+    "fields": {
+      "Name": "Auto CC Currency Brand Dollar",
+      "Loyalty Currency": {
+        "select": "Brand Dollar"
+      },
+      "Start Time": 28,
+      "Value": "5",
+      "Reward Type": {
+        "multi": [
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Currency - Entries",
+    "fields": {
+      "Name": "Auto CC Currency Entries",
+      "Loyalty Currency": {
+        "select": "Entries"
+      },
+      "Start Time": 28,
+      "Value": "6",
+      "Reward Type": {
+        "multi": [
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Birthday Rewards",
+    "fields": {
+      "Name": "Auto CC Reward Type Birthday Rewards",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "2",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - CSR Rewards",
+    "fields": {
+      "Name": "Auto CC Reward Type CSR Rewards",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "3",
+      "Reward Type": {
+        "multi": [
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Payment Registration Rewards",
+    "fields": {
+      "Name": "Auto CC Reward Type Payment Registration Rewards",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "4",
+      "Reward Type": {
+        "multi": [
+          "Payment Registration Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Promo Code",
+    "fields": {
+      "Name": "Auto CC Reward Type Promo Code",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "5",
+      "Reward Type": {
+        "multi": [
+          "Promo Code"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Referral Benefit Reward",
+    "fields": {
+      "Name": "Auto CC Reward Type Referral Benefit Reward",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "6",
+      "Reward Type": {
+        "multi": [
+          "Referral Benefit Reward"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Referred Benefit Reward",
+    "fields": {
+      "Name": "Auto CC Reward Type Referred Benefit Reward",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "7",
+      "Reward Type": {
+        "multi": [
+          "Referred Benefit Reward"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Registration Rewards",
+    "fields": {
+      "Name": "Auto CC Reward Type Registration Rewards",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "8",
+      "Reward Type": {
+        "multi": [
+          "Registration Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - SMS Opt in",
+    "fields": {
+      "Name": "Auto CC Reward Type SMS Opt in",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "9",
+      "Reward Type": {
+        "multi": [
+          "SMS Opt in"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Reward Type - Third Party Rewards",
+    "fields": {
+      "Name": "Auto CC Reward Type Third Party Rewards",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "10",
+      "Reward Type": {
+        "multi": [
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - S&D + 2 reward types",
+    "fields": {
+      "Name": "Auto CC Combination S&D + 2 reward types",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "2",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards",
+          "CSR Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Points + 2 reward types",
+    "fields": {
+      "Name": "Auto CC Combination Points + 2 reward types",
+      "Loyalty Currency": {
+        "select": "Points"
+      },
+      "Start Time": 28,
+      "Value": "3",
+      "Reward Type": {
+        "multi": [
+          "Promo Code",
+          "Registration Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Cents Off Per Gallon + 2 reward types",
+    "fields": {
+      "Name": "Auto CC Combination Cents Off Per Gallon + 2 reward types",
+      "Loyalty Currency": {
+        "select": "Cents Off Per Gallon"
+      },
+      "Start Time": 28,
+      "Value": "4",
+      "Reward Type": {
+        "multi": [
+          "Referral Benefit Reward",
+          "Referred Benefit Reward"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Brand Dollar + 2 reward types",
+    "fields": {
+      "Name": "Auto CC Combination Brand Dollar + 2 reward types",
+      "Loyalty Currency": {
+        "select": "Brand Dollar"
+      },
+      "Start Time": 28,
+      "Value": "5",
+      "Reward Type": {
+        "multi": [
+          "SMS Opt in",
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Entries + 2 reward types",
+    "fields": {
+      "Name": "Auto CC Combination Entries + 2 reward types",
+      "Loyalty Currency": {
+        "select": "Entries"
+      },
+      "Start Time": 28,
+      "Value": "6",
+      "Reward Type": {
+        "multi": [
+          "Payment Registration Rewards",
+          "Birthday Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - S&D + all reward types",
+    "fields": {
+      "Name": "Auto CC Combination S&D + all reward types",
+      "Loyalty Currency": {
+        "select": "S&D"
+      },
+      "Start Time": 28,
+      "Value": "2",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards",
+          "CSR Rewards",
+          "Payment Registration Rewards",
+          "Promo Code",
+          "Referral Benefit Reward",
+          "Referred Benefit Reward",
+          "Registration Rewards",
+          "SMS Opt in",
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Points + all reward types",
+    "fields": {
+      "Name": "Auto CC Combination Points + all reward types",
+      "Loyalty Currency": {
+        "select": "Points"
+      },
+      "Start Time": 28,
+      "Value": "3",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards",
+          "CSR Rewards",
+          "Payment Registration Rewards",
+          "Promo Code",
+          "Referral Benefit Reward",
+          "Referred Benefit Reward",
+          "Registration Rewards",
+          "SMS Opt in",
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Cents Off Per Gallon + all reward types",
+    "fields": {
+      "Name": "Auto CC Combination Cents Off Per Gallon + all reward types",
+      "Loyalty Currency": {
+        "select": "Cents Off Per Gallon"
+      },
+      "Start Time": 28,
+      "Value": "4",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards",
+          "CSR Rewards",
+          "Payment Registration Rewards",
+          "Promo Code",
+          "Referral Benefit Reward",
+          "Referred Benefit Reward",
+          "Registration Rewards",
+          "SMS Opt in",
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Brand Dollar + all reward types",
+    "fields": {
+      "Name": "Auto CC Combination Brand Dollar + all reward types",
+      "Loyalty Currency": {
+        "select": "Brand Dollar"
+      },
+      "Start Time": 28,
+      "Value": "5",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards",
+          "CSR Rewards",
+          "Payment Registration Rewards",
+          "Promo Code",
+          "Referral Benefit Reward",
+          "Referred Benefit Reward",
+          "Registration Rewards",
+          "SMS Opt in",
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  },
+  {
+    "type": "Combination - Entries + all reward types",
+    "fields": {
+      "Name": "Auto CC Combination Entries + all reward types",
+      "Loyalty Currency": {
+        "select": "Entries"
+      },
+      "Start Time": 28,
+      "Value": "6",
+      "Reward Type": {
+        "multi": [
+          "Birthday Rewards",
+          "CSR Rewards",
+          "Payment Registration Rewards",
+          "Promo Code",
+          "Referral Benefit Reward",
+          "Referred Benefit Reward",
+          "Registration Rewards",
+          "SMS Opt in",
+          "Third Party Rewards"
+        ]
+      },
+      "Status": {
+        "select": "Active"
+      }
+    }
+  }
+]

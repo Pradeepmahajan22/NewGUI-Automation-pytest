@@ -1,0 +1,38 @@
+[
+  {
+    "type": "Redemption Level - S&D Active",
+    "fields": {
+      "Redemption Level Name": "Auto Level SD Active",
+      "Status": {"select": "Active"},
+      "Currency": {"select": "S&D"},
+      "Amount": "50"
+    }
+  },
+  {
+    "type": "Redemption Level - Points Active",
+    "fields": {
+      "Redemption Level Name": "Auto Level Points Active",
+      "Status": {"select": "Active"},
+      "Currency": {"select": "Points"},
+      "Amount": "100"
+    }
+  },
+  {
+    "type": "Redemption Level - S&D Inactive",
+    "fields": {
+      "Redemption Level Name": "Auto Level SD Inactive",
+      "Status": {"select": "Inactive"},
+      "Currency": {"select": "S&D"},
+      "Amount": "25"
+    }
+  },
+  {
+    "type": "Redemption Level - Points Inactive",
+    "fields": {
+      "Redemption Level Name": "Auto Level Points Inactive",
+      "Status": {"select": "Inactive"},
+      "Currency": {"select": "Points"},
+      "Amount": "75"
+    }
+  }
+]

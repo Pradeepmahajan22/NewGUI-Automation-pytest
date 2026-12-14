@@ -1,0 +1,222 @@
+[
+  {
+    "type": "Basic - default checkboxes",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic default",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": []
+  },
+  {
+    "type": "Basic - all checkboxes",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic all",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Basic - Age Verification Required only",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic Age Verification Required",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Age Verification Required"
+    ]
+  },
+  {
+    "type": "Basic - KIOSK Ad only",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic KIOSK Ad",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "KIOSK Ad?"
+    ]
+  },
+  {
+    "type": "Basic - Age Restricted only",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic Age Restricted",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Age Restricted"
+    ]
+  },
+  {
+    "type": "Basic - Marketing Ad only",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic Marketing Ad",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Marketing Ad"
+    ]
+  },
+  {
+    "type": "Basic - Sweep Stakes only",
+    "menu": "Basic",
+    "fields": {
+      "Advertisement Title": "Auto Ad Basic Sweep Stakes",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Featured - all checkboxes",
+    "menu": "Featured",
+    "fields": {
+      "Advertisement Title": "Auto Ad Featured all",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Tobacco - all checkboxes",
+    "menu": "Tobacco",
+    "fields": {
+      "Advertisement Title": "Auto Ad Tobacco all",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Alcohol - all checkboxes",
+    "menu": "Alcohol",
+    "fields": {
+      "Advertisement Title": "Auto Ad Alcohol all",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Link To External Site - all checkboxes",
+    "menu": "Link To External Site",
+    "fields": {
+      "Advertisement Title": "Auto Ad Link To External Site all",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description",
+      "URL": "https://www.example.com"
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Kiosk - all checkboxes",
+    "menu": "Kiosk",
+    "fields": {
+      "Advertisement Title": "Auto Ad Kiosk all",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Marketing - all checkboxes",
+    "menu": "Marketing",
+    "fields": {
+      "Advertisement Title": "Auto Ad Marketing all",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "Dover - all checkboxes",
+    "menu": "Dover",
+    "fields": {
+      "Advertisement Title": "Auto Ad Dover all",
+      "Start Date(mm/dd/yyyy)": 28,
+      "Description": "Auto advertisement description"
+    },
+    "checks": [
+      "Featured",
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  },
+  {
+    "type": "News - all checkboxes",
+    "menu": "News",
+    "fields": {
+      "Advertisement Title": "Auto Ad News all",
+      "Start Date(mm/dd/yyyy)": 28
+    },
+    "checks": [
+      "Age Verification Required",
+      "KIOSK Ad?",
+      "Age Restricted",
+      "Marketing Ad",
+      "Sweep Stakes"
+    ]
+  }
+]

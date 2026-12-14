@@ -26,6 +26,10 @@ def option(text):
     return (By.XPATH, f"//mat-option[normalize-space()='{text}'] | //*[@role='option'][normalize-space()='{text}']")
 
 
+class SaveRejected(AssertionError):
+    """The app refused the save and showed a popup; .message holds the popup text."""
+
+
 class CreateOfferPage(BasePage):
     # ---------- Page-level ----------
     SAVE_AS_DRAFT = (By.XPATH, "//button[normalize-space()='Save As Draft']")
@@ -328,6 +332,25 @@ class CreateOfferPage(BasePage):
         "});"
         "return [...out].filter(t => t && t !== '?');")
 
+    _POPUP_JS = (
+        "const vis = e => e.offsetParent !== null || getComputedStyle(e).position === 'fixed';"
+        "const out = [];"
+        "document.querySelectorAll('h1,h2,h3,h4,h5,div,span').forEach(h => {"
+        " if (!vis(h) || h.children.length || !/^(Failure|Error|Warning)!?$/.test(h.textContent.trim())) return;"
+        " let a = h; for (let k = 0; k < 4 && a.parentElement; k++) { a = a.parentElement; if (a.querySelector('button')) break; }"
+        " out.push(a.innerText.replace(/\\s*Okay\\s*$/, '').trim());"
+        "});"
+        "document.querySelectorAll('.alert, .toast, .mat-snack-bar-container, simple-snack-bar').forEach(e => {"
+        " if (vis(e) && e.innerText.trim()) out.push(e.innerText.trim()); });"
+        "return [...new Set(out)].join(' | ');")
+
+    def popup_text(self):
+        """Text of a visible Failure/Warning popup or banner (e.g. 'Active CPG Currency Redemption is already present')."""
+        try:
+            return " ".join(self.driver.execute_script(self._POPUP_JS).split())
+        except Exception:
+            return ""
+
     def finalize(self):
         log.info("Finalize: waiting for the Review Changes dialog (up to 60s)")
         # "Review Changes" dialog loads slowly; Finalize is clickable only once the form is valid.
@@ -352,7 +375,10 @@ class CreateOfferPage(BasePage):
                 break
         if not saved:
             invalid = self.driver.execute_script(self._INVALID_JS)
-            log.error("Not saved; invalid fields: %s", invalid)
+            popup = self.popup_text()
+            log.error("Not saved; popup: %r; invalid fields: %s", popup, invalid)
+            if popup:
+                raise SaveRejected(popup)
             raise AssertionError("Offer was not saved: 'Saved Successfully' never appeared after "
                                  f"Finalize. Invalid fields in the dialog: {invalid}")
         log.info("Saved Successfully shown; clicking Okay")
